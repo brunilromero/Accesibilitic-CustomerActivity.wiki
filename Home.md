@@ -18,7 +18,7 @@
 
 ![](https://github.com/brunilromero/Accesibilitic-CustomerActivity/blob/master/tabla%20readme.jpg)
 
-### 5.Finally, in the class hierarchy of the proposed ontology locate each class, defined class and watch their inferred instances. In the following figure is shown how CQ1 is visualized.
+### 5. Finally, in the class hierarchy of the proposed ontology locate each class, defined class and watch their inferred instances. In the following figure is shown how CQ1 is visualized.
 
 ![](https://github.com/brunilromero/Accesibilitic-CustomerActivity/blob/master/cq1.jpg)
 
