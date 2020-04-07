@@ -14,9 +14,11 @@
 ### 1. Creating a folder and downloading these two owl files: [ACCESIBILITIC-CustomerActivity.owl](https://github.com/brunilromero/Accesibilitic-CustomerActivity/blob/master/ACCESIBILITIC-CustomerActivity.owl), and [CustomerActivity.owl](https://github.com/brunilromero/Accesibilitic-CustomerActivity/blob/master/CustomerActivity.owl)
 ### 2. Opening ACCESIBILITIC-CustomerActivity.owl in Protégé. 
 ### 3. Choosing "Reasoner" from the menu bar, from the pull-down menu first select "Hermit 1.3.8.413" and finally “Start reasoner”.
-### 4. Observe the following table to understand with an example of how each CQ is solved. It is conformed by the class name, the defined classes, and the respective CQ. In the class hierarchy of the proposed ontology locate each class, defined class and watch their inferred instances.
+### 4. Observe the following table to understand with an example of how each CQ is solved. It is conformed by the class name, the defined classes, and the respective CQ. 
 
 ![](https://github.com/brunilromero/Accesibilitic-CustomerActivity/blob/master/tabla%20readme.jpg)
+
+In the class hierarchy of the proposed ontology locate each class, defined class and watch their inferred instances. In the following figure is shown how CQ1 is visualized.
 
 
 
