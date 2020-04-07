@@ -11,7 +11,7 @@
 ### Authors: Brunil D. Romero, María J. Rodríguez , María V. Hurtado, Hisham Haddad (2019)
 
 ### In order to visualize how ACCESIBILITIC-CustomerActivity ontology works the following steps should be taken into account:
-### 1. Creating a folder and downloading these two owl files: CustomerActivity.owl, and ACCESIBILITIC-CustomerActivity.owl
+### 1. Creating a folder and downloading these two owl files: CustomerActivity.owl, and 
 ### 2. Opening ACCESIBILITIC-CustomerActivity.owl in Protégé. 
 ### 3. Choosing "Reasoner" from the menu bar, from the pull-down menu first select "Hermit 1.3.8.413" and finally “Start reasoner”.
 ### 4. Observe the following table to understand with an example of how each CQ is solved. It is conformed by the class name, the defined classes, and the respective CQ. In the class hierarchy of the proposed ontology locate each class, defined class and watch their inferred instances.
